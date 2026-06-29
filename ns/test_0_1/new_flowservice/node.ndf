@@ -67,7 +67,7 @@
     <value name="document_data">0</value>
     <value name="startExecution">false</value>
     <value name="stopExecution">false</value>
-    <value name="onError">true</value>
+    <value name="onError">false</value>
   </record>
   <record name="circuitbreakersettings" javaclass="com.wm.util.Values">
     <value name="enabled">false</value>
